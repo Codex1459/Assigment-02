@@ -1,6 +1,6 @@
 # Assignment-02
 
-This repository contains Java programming practice problems for weeks 4 and 5, organized into three difficulty levels.
+This repository contains Java programming practice problems for weeks 3 and 4, organized into three difficulty levels.
 
 ## Project Structure
 
